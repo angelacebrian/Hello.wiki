@@ -1,1 +1,0 @@
-No entiendo que es lo que pasa
